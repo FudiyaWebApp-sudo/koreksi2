@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132A2E"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#14B8A6"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <!-- Scanner Frame Corners -->
+  <path d="M120 176V128a24 24 0 0 1 24-24h48" fill="none" stroke="#5EEAD4" stroke-width="20" stroke-linecap="round"/>
+  <path d="M392 176V128a24 24 0 0 0-24-24h-48" fill="none" stroke="#5EEAD4" stroke-width="20" stroke-linecap="round"/>
+  <path d="M120 336v48a24 24 0 0 0 24 24h48" fill="none" stroke="#5EEAD4" stroke-width="20" stroke-linecap="round"/>
+  <path d="M392 336v48a24 24 0 0 1-24 24h-48" fill="none" stroke="#5EEAD4" stroke-width="20" stroke-linecap="round"/>
+  <!-- Sheet Lines -->
+  <rect x="164" y="156" width="184" height="200" rx="18" fill="#F3F7F6" fill-opacity="0.95"/>
+  <rect x="192" y="186" width="80" height="14" rx="7" fill="#132A2E" fill-opacity="0.8"/>
+  <rect x="192" y="216" width="128" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="192" y="242" width="128" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="192" y="268" width="100" height="10" rx="5" fill="#94A3B8"/>
+  <!-- Checkmark Badge -->
+  <circle cx="310" cy="306" r="32" fill="#0F766E"/>
+  <path d="M296 306l10 10 20-22" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Laser Scan Line -->
+  <rect x="96" y="250" width="320" height="10" rx="5" fill="url(#accent)"/>
+</svg>

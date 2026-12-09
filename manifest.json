@@ -1,0 +1,18 @@
+{
+  "name": "AutoGrader LJU — Penilai Asesmen Sumatif",
+  "short_name": "AutoGrader LJU",
+  "description": "Aplikasi AI Vision untuk mengoreksi Lembar Jawaban Ujian (LJU) Pilihan Ganda & Pilihan Ganda Kompleks secara cepat.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F3F7F6",
+  "theme_color": "#132A2E",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
